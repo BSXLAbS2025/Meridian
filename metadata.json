@@ -1,0 +1,6 @@
+{
+  "name": "Meridian",
+  "description": "A liquid glass world clock, live solar daylight map, time converter, and curated global news edition.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
